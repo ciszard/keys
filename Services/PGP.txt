@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+To all interested parties:
+
+My PGP keys are stored at:
+
+    https://github.com/ciszard.gpg
+    (These keys are also published to https://keys.openpgp.org/)
+
+Last update: November 2025
+
+For guidance on how to verify these keys, including important warnings, key verification procedures, and identity confirmation steps, please refer to:
+
+    https://raw.githubusercontent.com/ciszard/keys/refs/heads/main/Verification.txt
+
+Verify signatures and check hashes to confirm key authenticity. 
+
+Thank you for your diligence.
+
+Change Log:
+    November 2025: Added the initial set of public keys.
+        9DB4DCBF61F9820D021797D8872CDE01D471684B
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSdtNy/YfmCDQIXl9iHLN4B1HFoSwUCaSa5kQAKCRCHLN4B1HFo
+S17qAP9Pr4Rhe+aJvupLFkFjwtc3/sE8SPOXGAaE7nb/jd++iwD+NxE4nzUZ3mUw
+w9SQJaA9IY5+t3HB4AcGL5D5e2HnUAs=
+=9VUx
+-----END PGP SIGNATURE-----

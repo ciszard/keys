@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Important Warnings:
+    This GitHub repository (https://github.com/ciszard/keys) and its files can always be reviewed for changes.
+    Any change to this repository should always be signed and verified. Unsigned, unverified, or suspicious changes should not be trusted.
+    Recent changes should always be scrutinized to ensure the integrity of my fingerprints and the authenticity of keys.
+    If you notice any suspicious changes, please contact me through a verified channel before trusting any new keys.
+
+Identity Confirmation:
+    If there is ANY concern or question about key authenticity or my identity, contact me directly and I will be more than happy to verify.
+    I will never refuse getting on camera to visually corroborate my identity. However, please note there may sometimes be a delay in arranging visual confirmation depending on my location and circumstances.
+
+Phone Verification:
+    My personal phone number has remained unchanged since my first cellphone.
+    I also maintain a Google Voice number for work purposes. This number appears in all of my professional signatures and has been unchanged since my first job.
+    Typically the only reason I would have a unexpected number is if I am traveling internationally and using a different temporary number.
+    If you ever have doubts or cannot reach me at my usual numbers, alternative verification options are always available.
+
+Out-of-Band Communication
+    In the event that my usual communication methods (such as email or phone) become untrusted or compromised, I have set up purpose-built, alternative contact methods for communication and verification. These channels are not actively monitored. If you send a message using one of these out-of-band methods, please ensure you take additional steps to draw my attention to it (such as notifying me through a different channel or in-person if feasible).
+    You can find and verify these alternative contact methods by searching for my personal (non-corporate) PGP fingerprint or personal email address on https://keyoxide.org/. 
+    The Keyoxide profile associated with me will only ever be signed using the same PGP fingerprint as listed  in this GitHub repository (https://github.com/ciszard/keys).  
+
+Verify signatures and check hashes to confirm key authenticity.
+
+Thank you for your diligence.
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSdtNy/YfmCDQIXl9iHLN4B1HFoSwUCaSa5XAAKCRCHLN4B1HFo
+SxGAAP9sku1pFUvU0iQb6RGm2TlG5uwJXMWIIIoeJkiBdHzcTgEAnehsKFk+gRra
+MbUoUyOfDrMZzRALwBkdiqTnmx02jAk=
+=OtsI
+-----END PGP SIGNATURE-----

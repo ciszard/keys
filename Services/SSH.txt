@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+To all interested parties:
+
+My SSH public keys are stored at:
+
+    https://github.com/ciszard.keys
+   
+Last update: November 2025
+
+For guidance on how to verify these SSH keys, including important warnings, key verification procedures, and identity confirmation steps, please refer to:
+
+    https://raw.githubusercontent.com/ciszard/keys/refs/heads/main/Verification.txt
+
+Verify key fingerprints and signatures to confirm key authenticity.
+
+Thank you for your diligence.
+
+Change Log:
+    November 2025: Added the initial set of SSH public keys and their fingerprints to the repository.
+        SHA256:sAVifdTuk9pya8Td1piOkRO8XKpvqWg8UdyX0Ybq2Ok
+        SHA256:gQCP4fONKvU64XflZRegVR3NH1tcuM4datwouVFuMzs
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSdtNy/YfmCDQIXl9iHLN4B1HFoSwUCaSa7xgAKCRCHLN4B1HFo
+SxSeAP9RDnE/sEdCWAqunDDWhIV66ki2Sy82BjZh4QnL+8jj0wD+KjNihuzqeull
+awpOPuAk3JHDn6vA4DQ3nuJwZ+rMAgE=
+=2AgR
+-----END PGP SIGNATURE-----
